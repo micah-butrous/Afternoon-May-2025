@@ -1,0 +1,15 @@
+body{
+   background-image: url(kakuma.JPG);
+   background-size: cover;
+}
+p{
+    color: blue;
+}
+#mc{
+    color: yellow;
+}
+.abc{
+border: 6px solid;
+border-radius: 26px;
+background-color: grey;
+}
